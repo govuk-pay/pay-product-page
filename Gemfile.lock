@@ -14,7 +14,7 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     autoprefixer-rails (9.8.6.5)
       execjs
@@ -117,7 +117,7 @@ GEM
     parslet (2.0.0)
     prettier_print (1.2.1)
     prism (2.1.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     rack (3.1.23)
     rack-livereload (0.6.1)
       rack (>= 3.0, < 3.2)
